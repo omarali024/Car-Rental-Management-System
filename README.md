@@ -1,4 +1,4 @@
-# 🚗 Car Rental Management System
+# Car Rental Management System
 
 A simple C++ console application for managing car rentals - Year 1 Project
 
@@ -52,11 +52,11 @@ This program lets you:
 
 ## Features
 
-- ✅ Simple login system
-- ✅ Car catalog display
-- ✅ Payment validation
-- ✅ Customer information storage
-- ✅ User-friendly interface
+-  Simple login system
+- Car catalog display
+-  Payment validation
+-  Customer information storage
+- User-friendly interface
 
 ## Requirements
 
@@ -65,7 +65,7 @@ This program lets you:
 
 ## Author
 
-Your Name - Year 1 Student
+omar ali - Year 1 Student
 
 ## Notes
 
